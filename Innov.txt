@@ -1,0 +1,73 @@
+Mathias -> Infra ( bon )
+	-> Pref Cyber / Infra
+	-> Salarié chef de projet
+ 	-> Salarié / Chef de projet
+	-> 8/10
+
+
+Boris   -> IA ( ? )
+	-> 32 ans
+	->  
+	-> 5/10
+
+
+
+Maxime 	-> B2 dev 
+	-> 19 ans 
+	-> Next.js FM javascript fullstack moderne 
+	-> (tweeter)
+	-> Parcours 
+ 	-> Muscu / course à pied
+	-> Jeu vidéos (inazuma Eleven)
+	-> Prendre un diplôme -> Travailler en remote depuis un autre pays (voyage)
+	-> Dev / Compétent
+	-> Travailler en indé
+	-> Mael
+	-> 8/10
+
+Alexandre
+	-> B2 Infra / Cyber
+	-> R fait encore ( pas d'exp)
+	-> Lecture / jeux vidéos / Modification de jeux / Manga 
+	-> 3/10
+
+
+Nicolas
+	-> B2 DEV FULL STACK
+	-> Symfony React React Native
+	-> 1/10
+	-> Kenjutsu / kendo   -> Déménagé à Bordeaux pour voir ses parents
+
+
+Simon 
+	-> B2 DEV
+	-> Stage MyDil développé un escape game en VR
+	-> Dev Mobile / React / js 
+ 	-> Dev Full-Stack 
+	-> Lancer une appli 
+	-> Salle / Golf / Forza
+
+Ziad 
+
+	-> Ia M2
+	-> Classification de client : catégoriser pour propose des annonces 
+	-> full stack data visualisation 
+	-> training de modèle et réseau de neurones.
+	-> Salarié premières années  
+	-> Foot Barça, FIFA boxe.
+
+Mael   
+	-> B2 Dev
+	-> Next.js React Typo front. ("base back") niv Mobile expo
+	-> Ambitieux
+	-> Sociable
+	-> Indé <3 / start-up
+	-> Entreprenariat
+	-> L'info / Musique / Motard 
+	-> Profil Intéressant 
+	-> 
+
+
+
+
+
