@@ -1,210 +1,42 @@
-/* ==============================
-   App Layout
-   ============================== */
-
-.app {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
 }
 
-/* ==============================
-   Navbar
-   ============================== */
-
-.navbar {
-  background: var(--color-card);
-  border-bottom: 1px solid var(--color-border);
-  padding: 0 var(--space-lg);
-  height: 56px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: sticky;
-  top: 0;
-  z-index: 100;
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
 }
 
-.navbar-brand {
-  font-size: var(--font-size-lg);
-  font-weight: 600;
-  color: var(--color-text);
-}
-
-.navbar-brand span {
-  color: var(--color-primary);
-}
-
-.navbar-links {
-  display: flex;
-  align-items: center;
-  gap: var(--space-lg);
-  list-style: none;
-}
-
-.navbar-links a {
-  color: var(--color-text-muted);
-  font-size: var(--font-size-sm);
-  font-weight: 500;
-  transition: color 0.2s ease;
-}
-
-.navbar-links a:hover,
-.navbar-links a.active {
-  color: var(--color-text);
-}
-
-/* ==============================
-   Main Content
-   ============================== */
-
-.main {
-  flex: 1;
-  padding: var(--space-xl) var(--space-lg);
-}
-
-.page-header {
-  margin-bottom: var(--space-xl);
-}
-
-.page-header h1 {
-  margin-bottom: var(--space-xs);
-}
-
-.page-header p {
-  color: var(--color-text-muted);
-  font-size: var(--font-size-sm);
-}
-
-/* ==============================
-   Stats Grid
-   ============================== */
-
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: var(--space-md);
-  margin-bottom: var(--space-xl);
-}
-
-.stat-card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-}
-
-.stat-card .label {
-  font-size: var(--font-size-xs);
-  font-weight: 500;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.stat-card .value {
-  font-size: 28px;
-  font-weight: 600;
-  color: var(--color-text);
-}
-
-.stat-card .change {
-  font-size: var(--font-size-xs);
-  font-weight: 500;
-}
-
-.stat-card .change.positive {
-  color: #16a34a;
-}
-
-.stat-card .change.negative {
-  color: #dc2626;
-}
-
-/* ==============================
-   Content Grid
-   ============================== */
-
-.content-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: var(--space-md);
-}
-
-@media (max-width: 768px) {
-  .content-grid {
-    grid-template-columns: 1fr;
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
   }
 }
 
-/* ==============================
-   Table
-   ============================== */
-
-.table-wrapper {
-  overflow-x: auto;
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
 }
 
-table {
-  width: 100%;
-  border-collapse: collapse;
+.card {
+  padding: 2em;
 }
 
-thead th {
-  text-align: left;
-  font-size: var(--font-size-xs);
-  font-weight: 500;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  padding: var(--space-sm) 0;
-  border-bottom: 1px solid var(--color-border);
-}
-
-tbody td {
-  padding: var(--space-md) 0;
-  font-size: var(--font-size-sm);
-  border-bottom: 1px solid var(--color-border);
-}
-
-tbody tr:last-child td {
-  border-bottom: none;
-}
-
-/* ==============================
-   Activity List
-   ============================== */
-
-.activity-list {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-}
-
-.activity-item {
-  display: flex;
-  gap: var(--space-md);
-  align-items: flex-start;
-}
-
-.activity-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--color-primary);
-  margin-top: 6px;
-  flex-shrink: 0;
-}
-
-.activity-content {
-  flex: 1;
-}
-
-.activity-content p {
-  font-size: var(--font-size-sm);
-  line-height: 1.4;
-}
-
-.activity-content time {
-  font-size: var(--font-size-xs);
-  color: var(--color-text-muted);
+.read-the-docs {
+  color: #888;
 }
