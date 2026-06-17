@@ -1,0 +1,50 @@
+<?php
+
+namespace App\Http\Controllers\Api;
+
+use App\Http\Controllers\Controller;
+use App\Http\Requests\Auth\LoginRequest;
+use App\Http\Requests\Auth\RegisterRequest;
+use App\Http\Resources\UserResource;
+use App\Services\AuthService;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
+
+class AuthController extends Controller
+{
+    public function __construct(private readonly AuthService $authService) {}
+
+    public function register(RegisterRequest $request): JsonResponse
+    {
+        $payload = $this->authService->register($request->validated());
+
+        return response()->json([
+            'data' => $payload,
+        ], 201);
+    }
+
+    public function login(LoginRequest $request): JsonResponse
+    {
+        return response()->json([
+            'data' => $this->authService->login($request->validated()),
+        ]);
+    }
+
+    public function logout(Request $request): JsonResponse
+    {
+        $this->authService->logout($request->user());
+
+        return response()->json([
+            'message' => 'Déconnecté avec succès.',
+        ]);
+    }
+
+    public function user(Request $request): JsonResponse
+    {
+        return response()->json([
+            'data' => [
+                'user' => UserResource::make($request->user())->resolve(),
+            ],
+        ]);
+    }
+}

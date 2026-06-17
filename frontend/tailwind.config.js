@@ -7,29 +7,28 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Charte Graphique "PolyDark"
-        poly: {
-          base: '#14161b',    // Fond principal
-          card: '#22252b',    // Fond des cartes
-          panel: '#2c2f36',   // Fond sidebar/détails
-          border: '#32363e',  // Bordures
-          hover: '#4d535e',   // Bordures au survol
+        primary: {
+          DEFAULT: '#801E00',
+          hover: '#6a1900',
         },
-        outcome: {
-          yes: '#00bfa5',     // Texte Oui
-          yesBg: '#0e4a3e',   // Fond Oui
-          yesHover: '#135c4e',
-          no: '#e15241',      // Texte Non
-          noBg: '#4a2121',    // Fond Non
-          noHover: '#5c2a2a',
+        surface: '#F2F2F2',
+        card: '#FFFFFF',
+        dark: {
+          DEFAULT: '#1B1F2E',
+          lighter: '#252A3A',
         },
-        text: {
-          muted: '#8b949e',   // Texte secondaire
-        }
+        yes: {
+          DEFAULT: '#2db36b',
+          bg: '#e5f7ee',
+        },
+        no: {
+          DEFAULT: '#e6505a',
+          bg: '#fce8e9',
+        },
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
-      }
+      },
     },
   },
   plugins: [],
